@@ -1,4 +1,4 @@
 {
-  "launcher": { "versionCode": 8117, "url": "https://github.com/CleanSlateStudios/tv-setup/releases/download/current/tv-launcher.apk" },
-  "setup": { "versionCode": 3, "url": "https://github.com/CleanSlateStudios/tv-setup/releases/download/current/tv-setup.apk" }
+  "launcher": { "versionCode": 8118, "url": "https://github.com/CleanSlateStudios/tv-setup/releases/download/current/tv-launcher.apk" },
+  "setup": { "versionCode": 4, "url": "https://github.com/CleanSlateStudios/tv-setup/releases/download/current/tv-setup.apk" }
 }
